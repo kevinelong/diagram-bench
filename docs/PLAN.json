@@ -1,0 +1,25 @@
+{
+    "why":  "",
+    "rules":  [
+
+              ],
+    "tasks":  [
+                  {
+                      "id":  "recent-window-measurement",
+                      "title":  "RECENT_POLICY 12/24/48 is measured on the real gallery and the window is decided from the numbers",
+                      "acceptance":  "python tools/gate-recent-window.py must exit 0: docs/RECENT-WINDOW-2026-12-19.md records the real-gallery measurement at 12/24/48 with the fraction inside the window that is in no family, names the gallery path and row counts, and makes a keep/change recommendation; the probe script is committed",
+                      "note":  "PLAN-OPEN-20261030.md 2.2: RECENT_POLICY = 24 was chosen by Kevin on 2026-10-30 and nothing measured says 24 is right. Run the existing plan over the real gallery and measure the fraction of pictures that are inside the window but not in any family at 12, 24 and 48. Commit a small repeatable probe (tools/recent_window_probe.py or scripts/) and write docs/RECENT-WINDOW-2026-12-19.md with the gallery path, counts, table and recommendation: keep 24 or change it. Do not change RECENT_POLICY in this row; that follows the recommendation.",
+                      "files":  [
+                                    "docs/RECENT-WINDOW-2026-12-19.md",
+                                    "tools/recent_window_probe.py",
+                                    "tools/gate-recent-window.py",
+                                    "PLAN-OPEN-20261030.md"
+                                ],
+                      "kind":  "none",
+                      "size":  "small",
+                      "budget":  30,
+                      "origin":  "manager",
+                      "status":  "pending"
+                  }
+              ]
+}
